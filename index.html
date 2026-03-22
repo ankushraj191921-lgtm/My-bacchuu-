@@ -1,0 +1,68 @@
+<!DOCTYPE html><html>
+<head>
+<title>My Angel</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: pink;
+  overflow: hidden;
+}
+h1 { margin-top: 60px; }button {
+padding: 12px 25px;
+font-size: 18px;
+margin: 10px;
+position: absolute;
+border: none;
+border-radius: 10px;
+}
+
+#yes {
+position: static;
+background-color: red;
+color: white;
+}
+
+#no {
+background-color: gray;
+color: white;
+}
+
+#message {
+font-size: 30px;
+color: white;
+margin-top: 20px;
+}
+</style>
+
+</head>
+<body><h1>My Bacchuu ❤️</h1>
+<h2>Do you love me?</h2><button id="yes" onclick="celebrate()">Yes ❤️</button>
+<button id="no" onclick="moveButton()">No 😢</button>
+
+<div id="message"></div><script>
+function moveButton() {
+  var btn = document.getElementById("no");
+  var x = Math.random() * (window.innerWidth - 100);
+  var y = Math.random() * (window.innerHeight - 100);
+  btn.style.left = x + "px";
+  btn.style.top = y + "px";
+}
+
+function celebrate() {
+  document.body.style.background = "linear-gradient(to right, purple, pink)";
+  document.getElementById("message").innerHTML =
+  "🎉 I love uhh too angel ❤️❤️😽 🎉";
+
+  for (let i = 0; i < 60; i++) {
+    let heart = document.createElement("div");
+    heart.innerHTML = "❤️";
+    heart.style.position = "absolute";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = Math.random() * window.innerHeight + "px";
+    heart.style.fontSize = "24px";
+    document.body.appendChild(heart);
+  }
+}
+</script></body>
+</html>
